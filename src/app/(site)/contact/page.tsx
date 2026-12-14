@@ -1,0 +1,8 @@
+export default function ContactPage() {
+  return (
+    <section>
+      <h1>About Painted Dog Conservation</h1>
+      <p>Learn more about our organisation and our mission.</p>
+    </section>
+  );
+}
